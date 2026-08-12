@@ -1,0 +1,6 @@
+{
+  "name": "AI Trading Command Center",
+  "description": "A real-time trading dashboard for MNQ futures featuring Gemini AI evaluation, session liquidity matrix, and economic calendar widgets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
